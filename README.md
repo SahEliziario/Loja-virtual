@@ -1,68 +1,80 @@
-🛍️ Loja Virtual em Python
+# 🛍️ Loja Virtual em Python
 
-Projeto pessoal desenvolvido em Python com o objetivo de praticar conceitos de Programação Orientada a Objetos (POO) por meio da criação de uma loja virtual de roupas.
+Projeto pessoal desenvolvido em **Python** para praticar conceitos de **Programação Orientada a Objetos (POO)** por meio da criação de um sistema simples de loja virtual de roupas.
 
-🎯 Objetivo
+## 🎯 Objetivo
 
-Desenvolver um sistema simples de loja virtual, permitindo cadastrar diferentes tipos de roupas, adicionar e remover produtos do carrinho e calcular o valor total das compras, considerando os descontos de cada produto.
+Desenvolver um sistema que simula uma loja virtual, permitindo cadastrar diferentes tipos de roupas, gerenciar produtos no carrinho de compras e calcular o valor final da compra com aplicação de descontos específicos.
 
-⚙️ Funcionalidades
+## ⚙️ Funcionalidades
 
-- Criação de diferentes tipos de roupas: camiseta, calça e vestido.
+- Cadastro e criação de diferentes tipos de roupas: camisetas, calças e vestidos.
 - Adição de produtos ao carrinho.
 - Remoção de produtos do carrinho.
 - Cálculo do preço final de cada produto.
-- Aplicação de descontos específicos.
+- Aplicação de descontos específicos por produto.
 - Cálculo do valor total da compra.
-- Exibição do resumo dos produtos no carrinho.
+- Exibição do resumo dos produtos adicionados ao carrinho.
 
-📚 Conceitos aplicados
+## 📚 Conceitos aplicados
 
-Durante o desenvolvimento, foram praticados os seguintes conceitos de Programação Orientada a Objetos:
+Durante o desenvolvimento, foram praticados conceitos fundamentais de POO:
 
-- Classes e objetos: criação e utilização de estruturas para representar os produtos e o carrinho.
-- Herança: reutilização de atributos e métodos entre as classes.
-- Polimorfismo: utilização do método "calcular_preco_final()" com comportamentos diferentes para cada tipo de roupa.
-- Agregação: relacionamento entre o carrinho e os produtos adicionados a ele.
+- **Classes e objetos:** representação dos produtos e do carrinho por meio de classes.
+- **Herança:** reutilização de atributos e métodos entre classes.
+- **Polimorfismo:** implementação do método `calcular_preco_final()` com comportamentos específicos para cada tipo de roupa.
+- **Agregação:** relacionamento entre o carrinho e os produtos adicionados.
 
-📁 Estrutura do projeto
+## 📁 Estrutura do projeto
 
+```text
 Loja Virtual/
 │
 ├── produto.py
 ├── roupa.py
 ├── carrinho.py
 └── main.py
+```
 
-- "produto.py": contém a classe base Produto.
-- "roupa.py": contém a classe Roupa e suas classes derivadas.
-- "carrinho.py": gerencia os produtos e os cálculos da compra.
-- "main.py": realiza a execução e os testes do sistema.
+| Arquivo | Descrição |
+|---|---|
+| `produto.py` | Contém a classe base Produto. |
+| `roupa.py` | Define a classe Roupa e suas classes derivadas. |
+| `carrinho.py` | Gerencia os produtos e os cálculos da compra. |
+| `main.py` | Responsável pela execução do sistema. |
 
-🛠️ Tecnologias utilizadas
+## 🛠️ Tecnologias utilizadas
 
 - Python 3
 - Visual Studio Code
 - Programação Orientada a Objetos
 
-▶️ Como executar
+## ▶️ Como executar
 
-1. Clone este repositório:
+**1. Clone o repositório:**
 
+```bash
 git clone URL_DO_REPOSITORIO
+```
 
-2. Acesse a pasta do projeto:
+**2. Acesse a pasta do projeto:**
 
+```bash
 cd "Loja Virtual"
+```
 
-3. Execute o arquivo principal:
+**3. Execute o arquivo principal:**
 
+```bash
 python main.py
+```
 
-🚀 Aprendizados
+## 🚀 Aprendizados
 
-Este projeto foi desenvolvido como exercício prático para consolidar conhecimentos em Python e Programação Orientada a Objetos, trabalhando com organização de código, reutilização de classes e relacionamento entre objetos.
+O desenvolvimento deste projeto proporcionou a oportunidade de colocar em prática conceitos de Programação Orientada a Objetos, explorando a criação e organização de classes, reutilização de código e relacionamento entre diferentes objetos.
+
+Além disso, foi possível trabalhar a estruturação de um projeto em Python, dividindo responsabilidades entre arquivos e desenvolvendo uma aplicação com funcionalidades integradas.
 
 ---
 
-Projeto desenvolvido para fins de estudo e aprendizado.
+*Projeto desenvolvido para fins de estudo e aprendizado.*
